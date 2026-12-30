@@ -1,0 +1,101 @@
+{
+  "format": 1,
+  "models": [
+    {
+      "name": "Miner's cottage",
+      "name_it": "Casa del minatore",
+      "author": "pBielli/civitas-models",
+      "licence": "CC0-1.0",
+      "kind": "HOUSE_SMALL",
+      "size": [
+        9,
+        9,
+        10
+      ],
+      "minecraft": "1.20.1",
+      "mods": [],
+      "file": "models/miners-cottage.nbt",
+      "preview": "previews/miners-cottage.png"
+    },
+    {
+      "name": "Smithy with an open forge",
+      "name_it": "Fucina con forgia aperta",
+      "author": "pBielli/civitas-models",
+      "licence": "CC0-1.0",
+      "kind": "WORKSHOP",
+      "size": [
+        11,
+        9,
+        9
+      ],
+      "minecraft": "1.20.1",
+      "mods": [],
+      "file": "models/smithy.nbt",
+      "preview": "previews/smithy.png"
+    },
+    {
+      "name": "Dovecote",
+      "name_it": "Colombaia",
+      "author": "pBielli/civitas-models",
+      "licence": "CC0-1.0",
+      "kind": "DECOR",
+      "size": [
+        7,
+        13,
+        7
+      ],
+      "minecraft": "1.20.1",
+      "mods": [],
+      "file": "models/dovecote.nbt",
+      "preview": "previews/dovecote.png"
+    },
+    {
+      "name": "Greenhouse",
+      "name_it": "Serra",
+      "author": "pBielli/civitas-models",
+      "licence": "CC0-1.0",
+      "kind": "FARM",
+      "size": [
+        9,
+        6,
+        13
+      ],
+      "minecraft": "1.20.1",
+      "mods": [],
+      "file": "models/greenhouse.nbt",
+      "preview": "previews/greenhouse.png"
+    },
+    {
+      "name": "Wash house",
+      "name_it": "Lavatoio",
+      "author": "pBielli/civitas-models",
+      "licence": "CC0-1.0",
+      "kind": "OTHER",
+      "size": [
+        9,
+        9,
+        7
+      ],
+      "minecraft": "1.20.1",
+      "mods": [],
+      "file": "models/wash-house.nbt",
+      "preview": "previews/wash-house.png"
+    },
+    {
+      "name": "Garden pavilion",
+      "name_it": "Padiglione da giardino",
+      "author": "pBielli/civitas-models",
+      "licence": "CC0-1.0",
+      "kind": "DECOR",
+      "size": [
+        9,
+        8,
+        9
+      ],
+      "minecraft": "1.20.1",
+      "mods": [],
+      "file": "models/garden-pavilion.nbt",
+      "preview": "previews/garden-pavilion.png"
+    }
+  ]
+}
