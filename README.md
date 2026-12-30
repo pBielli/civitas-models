@@ -4,6 +4,8 @@
 
 An open catalogue of buildings for the **Civitas** Minecraft mod (Forge 1.20.1). In the mod's web panel, page *Models*, they appear under *Catalogue*: look at one in 3D, teach it to a village, or have it built on a spot. The `.nbt` files also work with vanilla structure blocks.
 
+![](previews/in-game.jpg)
+
 | | | |
 |---|---|---|
 | ![](previews/miners-cottage.png)<br>Miner's cottage | ![](previews/smithy.png)<br>Smithy with an open forge | ![](previews/dovecote.png)<br>Dovecote |

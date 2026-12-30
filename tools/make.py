@@ -107,7 +107,7 @@ def miners_cottage():
     for z in (1, 7): m.set(4, 5, z, pane("x"))
     for x in (1, 7): m.set(x, 2, 4, pane("z"))
     m.set(3, 2, 1, pane("x")); m.set(5, 2, 1, pane("x")); m.set(2, 2, 7, pane("x")); m.set(6, 2, 7, pane("x"))
-    m.door(4, 1, 7, "spruce", "north"); m.set(4, 0, 8, "cobblestone"); m.set(4, 0, 9, "gravel")
+    m.door(4, 1, 7, "spruce", "north"); m.set(4, 0, 8, "cobblestone"); m.set(4, 0, 9, "cobblestone")
     m.bed(2, 1, 3, "brown", "north"); m.bed(6, 1, 3, "brown", "north")
     m.set(4, 1, 2, "furnace[facing=south,lit=false]"); m.set(3, 1, 2, "crafting_table"); m.set(5, 1, 2, "barrel[facing=up,open=false]")
     m.set(2, 1, 6, "potted_fern"); m.set(4, 4, 4, f"spruce_planks"); m.set(4, 3, 4, LAMP)
@@ -230,7 +230,7 @@ COLOURS = {"cobblestone": 0x7f7f7f, "spruce": 0x73552f, "dark_oak": 0x43301a, "w
            "furnace": 0x6a6a6a, "crafting": 0x9a6b3c, "barrel": 0x86643a, "lantern": 0xf0b050, "stone_bricks": 0x7a797a, "brick": 0x96604f, "sandstone": 0xdfd6aa, "oak": 0xa2824e,
            "ladder": 0x8a6a3a, "hay": 0xb8980f, "lightning": 0xc06a4a, "farmland": 0x5a3a20, "water": 0x3f62d8, "carrots": 0xe07a1a, "potatoes": 0x6a9a3a, "beetroots": 0x9a3040,
            "wheat": 0xd8b84a, "birch": 0xc4b37b, "composter": 0x70461f, "andesite": 0x848684, "smooth_stone": 0x9e9e9e, "diorite": 0xc0c1c2, "quartz": 0xece6df, "copper": 0x4f997d,
-           "end_rod": 0xf4e8d8, "azalea": 0xc060b0, "potted": 0x4a8a3a, "gravel": 0x837f7e, "chest": 0xa37229, "smithing": 0x393b46, "blast": 0x515051, "anvil": 0x444444,
+           "end_rod": 0xf4e8d8, "azalea": 0xc060b0, "potted": 0x4a8a3a, "chest": 0xa37229, "smithing": 0x393b46, "blast": 0x515051, "anvil": 0x444444,
            "cauldron": 0x4a494a, "grindstone": 0x8d8d8d, "deepslate": 0x363637}
 
 

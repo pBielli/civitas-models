@@ -4,6 +4,8 @@
 
 Un catalogo aperto di edifici per **Civitas**, mod per Minecraft (Forge 1.20.1). Nel pannello web della mod, pagina *Modelli*, compaiono sotto *Catalogo*: si guardano in 3D, si insegnano a un villaggio o si fanno costruire in un punto. I file `.nbt` funzionano anche con i blocchi struttura del gioco base.
 
+![](previews/in-game.jpg)
+
 | | | |
 |---|---|---|
 | ![](previews/miners-cottage.png)<br>Casa del minatore | ![](previews/smithy.png)<br>Fucina con forgia aperta | ![](previews/dovecote.png)<br>Colombaia |
